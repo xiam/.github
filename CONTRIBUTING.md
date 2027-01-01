@@ -1,10 +1,10 @@
 # Contributing
 
-Thank you for your interest in this project.
+Thank you for your interest in this project. Everything here is open source, and forks are always welcome.
 
-I have decided not to accept pull requests from outside the project's maintainers. I maintain this project with the help of AI agents, and any text or code in a pull request might carry harmful instructions. I can no longer review every pull request myself. So, to protect the people who rely on this code, I have taken an extreme measure: I read every report myself first, and every fix is written on the maintainers' side. The decision is mine, and it is not a judgment on your work.
+Because I build and maintain these repositories alongside coding agents, I'm temporarily pausing external pull requests. Keeping untrusted patches out of automated agent context is the simplest way to keep the code and releases safe for everyone who uses them. I'll revisit this as better safeguards become available.
 
-## What I welcome
+## How you can help
 
 **Bug reports**, as issues. A report helps most when it includes:
 
@@ -13,10 +13,10 @@ I have decided not to accept pull requests from outside the project's maintainer
 - a small code example that triggers it, if you can make one;
 - the project version, your runtime version, and your operating system.
 
-**Ideas for a fix**, described in words. Tell me where the problem is and what you think should change. Please do not send a finished patch: I will not use it as sent, even when it is correct. A clear way to reproduce the problem is worth more than a complete solution.
+**Ideas for a fix**, described in words. Tell me where the problem is and what you think should change. Please skip finished patches for now — a clear reproduction and description is much easier to act on safely.
 
 **Security reports**, sent privately. Do not open a public issue. Use "Report a vulnerability" on the repository's Security tab.
 
-**Forks.** The license has not changed.
+**Forks.** The licenses have not changed, and you are always free to build on this code in your own fork.
 
-I will revisit this decision when there is a better solution. Until then, it stands. Thank you for understanding.
+Thank you for understanding and for using these projects.
